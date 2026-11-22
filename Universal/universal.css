@@ -1,17 +1,25 @@
+:root {
+    --rose: #C4737C;
+    --beige: #E1D3CA;
+    --off-white: #F3EEE9;
+    --lilac: #DFA0F3;
+}
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
+
 body {
-    background-color: #001450;
+    background-color: var(--beige);
 }
 
 img {
     border-radius: 32%;
     object-fit: cover;
-    border: 5px solid #001450;
+    border: 5px solid var(--lilac);
     display: block;
     margin: 0 auto;
 }
@@ -33,12 +41,12 @@ img {
 .sidebar {
     width: 250px;
     min-height: 100vh;
-    background-color: #94afff;
-    color: #001450;
+    background-color: var(--rose);
     padding: 25px;
     display: flex;
     flex-direction: column;
 }
+
 .sidebar .head {
     text-align: center;
 }
@@ -56,6 +64,5 @@ img {
     font-size: 30px;
     font-weight: bold;
     text-decoration: none;
-    color: #001450;
+    color: var(--off-white);
 }
-

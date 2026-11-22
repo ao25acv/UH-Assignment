@@ -4,16 +4,14 @@
     gap: 25px;
     padding: 30px;
     min-height: 100vh;
-    background-color: #001450;
+    background-color: var(--beige);
 }
-
 
 .leftcolumn {
     display: grid;
     grid-template-rows: 2fr 1fr;
     gap: 25px;
 }
-
 
 .rightcolumn {
     display: grid;
@@ -22,8 +20,7 @@
 }
 
 .employment, .aboutme, .contact, .projects {
-    color: #001450;
     padding: 30px;
     border-radius: 15px;
-    background-color: #96afff;
+    background-color: var(--off-white);
 }
