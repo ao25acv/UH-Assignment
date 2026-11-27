@@ -9,13 +9,13 @@
 
 .leftcolumn {
     display: grid;
-    grid-template-rows: 2fr 1fr;
+    grid-template-rows: 1fr 2fr;
     gap: 25px;
 }
 
 .rightcolumn {
     display: grid;
-    grid-template-rows: 1fr 2fr;
+    grid-template-rows: 2fr 1fr;
     gap: 25px;
 }
 
@@ -23,4 +23,32 @@
     padding: 30px;
     border-radius: 15px;
     background-color: var(--off-white);
+}
+
+.aboutme {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+.aboutme p {
+    font-size: 23px;
+}
+
+.employment{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    font-size: 24px;
+}
+
+.employment div{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+img {
+    border-radius: 32%;
+    object-fit: cover;
+    border: 5px solid var(--lilac);
+    display: block;
+    margin: 0 auto;
 }
