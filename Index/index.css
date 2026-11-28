@@ -56,6 +56,25 @@
     font-size: 20px;
 }
 
+.social div{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: 24px;
+    align-items: center;
+}
+
+.social{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+
+
+
+
+
+
+
 .selector {
     display: flex;
     justify-content: center;
