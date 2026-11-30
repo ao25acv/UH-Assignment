@@ -1,6 +1,6 @@
 
 const form = document.getElementById("contact_form");
-const status = document.getElementById("form-status");
+const status = document.getElementById("form_status");
 
 form.addEventListener("submit", function(event) {
     event.preventDefault();
@@ -14,7 +14,7 @@ form.addEventListener("submit", function(event) {
         `Name: ${name}\nEmail: ${email}\n\n${message}`
     )}`;
 
-    status.textContent = "Opening your email application...";
+    status.textContent = "Opening your email application of choice!";
 
     window.location.href = mailto;
 });
