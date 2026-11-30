@@ -1,0 +1,105 @@
+.core{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.social{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+.contact{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.other{
+    align-items: center;
+    padding: 30px;
+}
+
+.contacts{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+.contacts > div > div{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    font-size: 24px;
+    align-items: center;
+}
+
+/**
+    Contact Me
+**/
+
+.contact_me {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 30px;
+}
+
+#contact_form {
+    display: grid;
+    grid-template-rows: auto 1fr 1fr 1fr 2fr auto;
+    gap: 20px;
+}
+
+#contact_form > h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+#contact_form > div {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 10px;
+}
+
+#contact_form label {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#contact_form input, #contact_form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    font-family: inherit;
+    font-size: 18px;
+    border: 1px solid var(--rose);
+    border-radius: 8px;
+    background: transparent;
+    outline: none;
+}
+
+#contact_form input:focus, #contact_form textarea:focus {
+    border: 2px solid var(--rose);
+}
+
+#contact_form textarea {
+    resize: vertical;
+}
+
+#contact_form button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--rose);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#contact_form button:hover {
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+#form-status {
+    font-size: 16px;
+    text-align: center;
+}

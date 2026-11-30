@@ -1,130 +1,153 @@
 .core {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-    padding: 30px;
-    min-height: 100vh;
-    background-color: var(--beige);
+    grid-template-columns: 1fr 1fr;
 }
 
-.leftcolumn {
+
+.rightcolumn {
     display: grid;
-    grid-template-rows: 1fr 2fr;
-    gap: 25px;
+    grid-template-rows: 2.2fr 1fr;
 }
 
-.rightcolumn{
+/**
+    Experience
+ **/
+
+.experience {
     display: grid;
-    grid-template-rows: 2fr 1fr;
-    gap: 25px;
+    grid-template-rows: 1fr 0.6fr;
 }
 
-.aboutme, .project, .qualifiers, .contacts{
-    padding: 30px;
-    border-radius: 15px;
-    background-color: var(--off-white);
-}
 
-.aboutme {
+.certificates > div, .hands_on > div {
     display: grid;
-    grid-template-columns: 2fr 1fr;
-}
-
-.aboutme p {
-    font-size: 23px;
-}
-
-
-.employment{
-    display: grid;
-    grid-template-rows: 1fr 1fr 1fr;
-    align-items: center;
-}
-.company{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 24px;
     font-size: 24px;
     align-items: center;
+    justify-items: center;
+    text-align: center;
 }
 
-.qualifiers, .contacts{
+.certificates{
     display: grid;
-    grid-template-rows: 1fr 50px;
+    grid-template-rows: 0.2fr 0.2fr 1fr 1fr;
+    gap: 24px;
 }
 
-.company p{
+.certificates > h2, .hands_on > h2 {
+    justify-items: center;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.certificates > .labels, .hands_on > .labels {
+    justify-items: center;
+    align-items: center;
+    gap: 24px;
     font-size: 20px;
 }
 
-.social div{
+.certificates > div:not(.labels) > div, .hands_on > div:not(.labels) > div{
     display: grid;
     grid-template-columns: 1fr 1fr;
-    font-size: 24px;
     align-items: center;
+    justify-items: center;
+    text-align: center;
+    gap: 24px;
 }
+
+.hands_on{
+    display: grid;
+    grid-template-rows: 0.2fr 1fr;
+    gap: 24px;
+}
+
+/**
+
+    Contacts
+**/
 
 .social{
     display: grid;
     grid-template-rows: 1fr 1fr 1fr;
 }
 
-
-
-
-
-
-
-
-.selector {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 35px;
-    height: 50px;
-}
-
-.btn {
-    border: none;
-    background: none;
-    cursor: pointer;
-    white-space: nowrap;
-    padding: 5px 0;
-    color: #999;
-    opacity: 0.55;
-    font-size: 18px;
-    transition: all 0.4s ease;
-}
-
-.btn.active {
-    color: #222;
-    opacity: 1;
-    font-size: 24px;
-    font-weight: bold;
-    position: relative;
-}
-
-.btn.active::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 3px;
-    background: #c000e8;
-    border-radius: 5px;
-}
-
 .contact{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+
+.other{
+    align-items: center;
+    padding: 30px;
+}
+
+.contacts > div > div{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    font-size: 24px;
+    align-items: center;
 }
 
 
 
-img {
-    border-radius: 32%;
-    object-fit: cover;
-    border: 5px solid var(--lilac);
-    display: block;
-    margin: 0 auto;
+/**
+===================================================================================================================
+**/
+
+
+
+.leftcolumn {
+    display: grid;
+    grid-template-rows: 1fr 2fr;
+}
+
+/**
+    About me
+**/
+/*
+    Basic introduction
+ */
+
+.basic_intro {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+.basic_intro > div > p {
+    font-size: 23px;
+}
+
+.basic_intro .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+/*
+    Projects
+ */
+
+.projects > div > div > h3{
+    font-size: 28px;
+}
+
+.projects > div > div > p{
+    font-size: 24px;
+}
+
+.projects > div > div{
+    display: grid;
+    grid-template-rows: 2fr 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+}
+
+.projects{
+    display: grid;
+    grid-template-rows: auto 50px;
 }

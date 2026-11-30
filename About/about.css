@@ -1,0 +1,136 @@
+.core{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 30px;
+}
+
+.introduction, .facts{
+    border-radius: 15px;
+    background-color: var(--off-white);
+}
+
+.rightcolumn {
+    display: grid;
+    grid-template-rows: auto;
+}
+
+
+/*
+    EDUCATION
+ */
+
+.education{
+    display: grid;
+    grid-template-columns: 20px 1fr;
+    padding: 30px;
+    align-items: center;
+}
+
+.education .header {
+    display: grid;
+    grid-template-rows: 40px 1fr 40px;
+    justify-items: center;
+    align-items: center;
+    gap: 10px;
+    height: 100%;
+}
+
+.education .header .line {
+    width: 4px;
+    height: 100%;
+    min-height: 200px;
+    background-color: var(--rose);
+}
+.main_education{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+}
+
+.main_education > div > p{
+    font-size: 20px;
+}
+
+.main_education > div > h5{
+    font-size: 24px;
+}
+
+
+.main_education > div > h3, .main_education > div > h4, .main_education > div > h4{
+    justify-items: center;
+    text-align: center;
+    font-size: 26px;
+}
+
+/*
+    SKILLS
+ */
+
+.skill_sets {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 24px;
+}
+
+.skill_sets > div > p, .skill_sets > div > div > h3{
+    justify-items: center;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--rose);
+}
+
+.skill_sets > div > div > h3{
+    font-size: 20px;
+}
+
+.soft_skills, .core_skills {
+    display: grid;
+    align-content: start;
+    gap: 24px;
+}
+
+.core_skills {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 0.1fr 1fr;
+    align-items: start;
+    justify-items: center;
+}
+
+.core_skills > p:first-child {
+    grid-column: 1 / -1;
+}
+
+.coding_proficiencies > p, .other_proficiencies > p, .skills > p{
+    justify-items: center;
+    text-align: center;
+    font-size: 22px;
+}
+
+.coding_proficiencies, .other_proficiencies, .skills {
+    display: grid;
+    grid-template-rows: auto;
+    justify-items: center;
+    align-items: center;
+    gap: 28px;
+}
+
+
+.about_me {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+
+.about_me > div > p {
+    font-size: 23px;
+}
+
+.about_me .profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}

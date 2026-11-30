@@ -7,152 +7,173 @@
     <link rel="stylesheet" href="../Universal/universal.css">
     <link rel="stylesheet" href="../Index/index.css">
 </head>
-
-
 <body>
 <div class="container">
-
-    <aside class="sidebar">
-        <div class="head">
-            <h2>Hello there!</h2>
-            <p id="time"></p>
-            <script src="index.js"></script>
-
-        </div>
-
-        <nav>
-            <a href="#index">Home Page</a>
-            <a href="#about">About Me</a>
-            <a href="#hobbies">My Hobbies</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </aside>
+    <div id="sidecurrent_underline-slot"></div>
 
     <main class="core">
-        <div class="leftcolumn">
-            <div class="aboutme">
+        <div class="sub_container leftcolumn">
+            <div class="content_bubble basic_intro">
                 <div class="description">
-                    <p>"I am a naturally curious person which is reflected by the subjects I do and the hobbies that I
+                    <p>"I am a naturally curious person which is reflected by the subjects I do and the hobbies that
+                        I
                         engage in.
-                        I usually like to keep myself busy and my way of doing that is indulging in projects revolving
+                        I usually like to keep myself busy and my way of doing that is indulging in projects
+                        revolving
                         around the
-                        course I am doing. This gives me the opportunity to read further than required in my studies and
+                        course I am doing. This gives me the opportunity to read further than required in my studies
+                        and
                         apply that
-                        knowledge to gain experience on aspects on the subject, a mindset that I apply in all the things
+                        knowledge to gain experience on aspects on the subject, a mindset that I apply in all the
+                        things
                         that I do."</p>
                 </div>
                 <div class="profile">
-                    <img src="Placeholder Image 200x200.png" alt="Picture of me">
+                    <img src="../Resources/Placeholder%20Image%20200x200.png" alt="Picture of me">
                     <h2>Alan Ogou-Thierry</h2>
                 </div>
             </div>
 
-            <div class="project">
-                <p>projects</p>
+            <div class="content_bubble projects">
+                <div class="project">
+                    <div class="route_merge">
+                        <img src="../Resources/Placeholder%20Image%20200x200.png" alt="Picture of me">
+                        <h3>RailWorks Route Merge Tool</h3>
+                        <p>The project aims to revive the discontinued RW Merge Route tool, allowing players to combine
+                            routes across the TSC library for longer, uninterrupted journeys.</p>
+                    </div>
+                    <div class="streaming_platform">
+                        <img src="../Resources/Placeholder%20Image%20200x200.png" alt="Picture of me">
+                        <h3>Streaming application</h3>
+                        <p>The project aims to create a personal streaming platform hosted on my own servers, providing
+                            access to legally obtained content.</p>
+                    </div>
+                    <div class="uk_pis_widget">
+                        <img src="../Resources/Placeholder%20Image%20200x200.png" alt="Picture of me">
+                        <h3>UK PIS Widget</h3>
+                        <p>The project aims to recreate real-world railway station departure boards, displaying live
+                            train information using the RealTimeTrains API.</p>
+                    </div>
+                    <div class="small_business">
+                        <img src="../Resources/Placeholder%20Image%20200x200.png" alt="Picture of me">
+                        <h3>Device refurbishing business</h3>
+                        <p>The project focuses on running a small computer refurbishment and repair business, buying
+                            damaged devices, restoring them for resale, and carrying out customer repairs.</p>
+                    </div>
+                </div>
+                <div class="selector">
+                    <button class="btn" data-section="route_merge">Project 1</button>
+                    <button class="btn" data-section="streaming_platform">Project 2</button>
+                    <button class="btn" data-section="uk_pis_widget">Project 3</button>
+                    <button class="btn" data-section="small_business">Project 4</button>
+                </div>
             </div>
+
 
         </div>
-        <div class="rightcolumn">
-            <div class="qualifiers">
 
-                <div class="employment">
+        <div class="sub_container rightcolumn">
+            <div class="content_bubble qualifiers">
 
-                    <div class="company">
-                        <img src="Placeholder Image 100x100.png" alt="Picture of me">
-                        <div class="employer_position">
-                            <p class="employer">TJX Europe</p>
-                            <p class="position">Store Associate</p>
-                        </div>
-                        <div class="location_period">
-                            <p class="location">Hatfield, Hertfordshire</p>
-                            <p class="period">Sep 2026 to Present</p>
-                        </div>
-                    </div>
 
-                    <div class="company">
-                        <img src="Placeholder Image 100x100.png" alt="Picture of me">
-                        <div class="employer_position">
-                            <p class="employer">ASDA</p>
-                            <p class="position">Service Colleague</p>
+                <div class="experience">
+                    <div class="certificates">
+                        <h2>Certificates</h2>
+                        <div class="labels">
+                            <h3>Company</h3>
+                            <h3>Full name</h3>
+                            <h3>Status</h3>
                         </div>
-                        <div class="location_period">
-                            <p class="location">Hatfield, Hertfordshire</p>
-                            <p class="period">Oct 2025 to Jun 2026</p>
+                        <div class="cert">
+                            <div class="company_info">
+                                <img src="../Resources/Placeholder%20Image%20100x100.png" alt="Picture of me">
+                                <p>Cisco</p>
+                            </div>
+                            <p>Cisco Certified Network Associate</p>
+                            <p>Working towards</p>
                         </div>
-                    </div>
-
-                    <div class="company">
-                        <img src="Placeholder Image 100x100.png" alt="Picture of me">
-                        <div class="employer_position">
-                            <p class="employer">West Berkshire Libraries</p>
-                            <p class="position">Library Assistant</p>
-                        </div>
-                        <div class="location_period">
-                            <p class="location">Newbury, Berkshire</p>
-                            <p class="period">Sep 2024 to Aug 2025</p>
+                        <div class="cert">
+                            <div class="company_info">
+                                <img src="../Resources/Placeholder%20Image%20100x100.png" alt="Picture of me">
+                                <p>CompTIA</p>
+                            </div>
+                            <p>Security+</p>
+                            <p>Working towards</p>
                         </div>
                     </div>
 
-<!--                    <div class="experience">-->
-
-<!--                    </div>-->
-
-<!--                    <div class="skills">-->
-
-<!--                    </div>-->
-
-
+                    <div class="hands_on">
+                        <h2>Hands-on experience</h2>
+                        <div class="labels">
+                            <h3>Company</h3>
+                            <h3>Role</h3>
+                            <h3>Time</h3>
+                        </div>
+                        <div class="internship">
+                            <div class="company_info">
+                                <img src="../Resources/Placeholder%20Image%20100x100.png" alt="Picture of me">
+                                <p>Tesco</p>
+                            </div>
+                            <p>Security Analyst</p>
+                            <p>Summer 2025</p>
+                        </div>
+                    </div>
                 </div>
 
-                <div class="selector">
-                    <button class="btn" data-section="employment">Employment</button>
-                    <button class="btn" data-section="experience">Experience</button>
-                    <button class="btn" data-section="skills">Skill Sets</button>
-                </div>
 
             </div>
+            <div class="content_bubble contacts">
 
-            <div class="contacts">
-                <!--                <div class="personal_contact">-->
-                <!--                    <div class="email">-->
-                <!--                        <img src="Placeholder Image 50x50.png" alt="Picture of me">-->
-                <!--                        <p class="emailAd">alanogou@gmail.com</p>-->
-                <!--                    </div>-->
-                <!--                    <div class="phone">-->
-                <!--                        <img src="Placeholder Image 50x50.png" alt="Picture of me">-->
-                <!--                        <p class="phoneNo">+44 7541902396</p>-->
-                <!--                    </div>-->
-                <!--                </div>-->
-                <div class="social">
-                    <div class="facebook">
-                        <img src="Placeholder Image 50x50.png" alt="Picture of me">
-                        <p class="phoneNo">Alan Ogou-Thierry</p>
+                <div class="contact">
+                    <div class="email">
+                        <img src="../Resources/Placeholder%20Image%2050x50.png" alt="Picture of me">
+                        <p class="app">email</p>
+                        <p class="emailAd">alanogou@gmail.com</p>
                     </div>
-                    <div class="linkdn">
-                        <img src="Placeholder Image 50x50.png" alt="Picture of me">
-                        <p class="phoneNo">Alan Ogou-Thierry</p>
-                    </div>
-                    <div class="discord">
-                        <img src="Placeholder Image 50x50.png" alt="Picture of me">
-                        <p class="phoneNo">Aogz</p>
+                    <div class="phone">
+                        <img src="../Resources/Placeholder%20Image%2050x50.png" alt="Picture of me">
+                        <p class="app">phone number</p>
+                        <p class="phoneNo">+44 7541902396</p>
                     </div>
                 </div>
-                <!--                <div class="other">-->
-                <!--                    <div class="GitHub">-->
-                <!--                        <img src="Placeholder Image 50x50.png" alt="Picture of me">-->
-                <!--                    </div>-->
-                <!--                </div>-->
+
+                <div class="social">
+                    <div class="facebook">
+                        <img src="../Resources/Placeholder%20Image%2050x50.png" alt="Picture of me">
+                        <p class="app">Facebook Account</p>
+                        <p class="link">Alan Ogou-Thierry</p>
+                    </div>
+                    <div class="linkdn">
+                        <img src="../Resources/Placeholder%20Image%2050x50.png" alt="Picture of me">
+                        <p class="app">Linkedin Account</p>
+                        <p class="link">Alan Ogou-Thierry</p>
+                    </div>
+                    <div class="discord">
+                        <img src="../Resources/Placeholder%20Image%2050x50.png" alt="Picture of me">
+                        <p class="app">Discord</p>
+                        <p class="link">aogz</p>
+                    </div>
+                </div>
+
+                <div class="other">
+                    <div class="GitHub">
+                        <img src="../Resources/Placeholder%20Image%2050x50.png" alt="Picture of me">
+                        <p class="app">Github</p>
+                        <p class="link">link</p>
+                    </div>
+                </div>
+
                 <div class="selector">
                     <button class="btn" data-section="contact">Contact Me</button>
                     <button class="btn" data-section="social">Social Media</button>
-                    <button class="btn" data-section="links">Quick Links</button>
+                    <button class="btn" data-section="other">Quick Links</button>
                 </div>
             </div>
         </div>
-
     </main>
 
 </div>
+<script src="../Index/index.js"></script>
+<script src="../Universal/universal.js"></script>
 </body>
 </html>

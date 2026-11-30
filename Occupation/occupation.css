@@ -1,0 +1,81 @@
+.core{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 30px;
+}
+
+.rightcolumn{
+    display: grid;
+    grid-template-rows: 40px 1fr;
+    justify-items: center;
+}
+
+.leftcolumn {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.rightcolumn > h1{
+    color: var(--rose);
+}
+
+.hobbies, .interests{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    font-size: 24px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.employment{
+    display: grid;
+    grid-template-columns: 30px 1fr;
+    padding: 30px;
+    align-items: center;
+}
+
+.employment .header {
+    display: grid;
+    grid-template-rows: 40px 1fr 40px;
+    justify-items: center;
+    align-items: center;
+    gap: 10px;
+    height: 100%;
+}
+
+.employment_history {
+    padding: 30px;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    gap: 24px;
+    font-size: 22px;
+    height: 100%;
+}
+
+.employment .header .line {
+    width: 4px;
+    height: 100%;
+    min-height: 200px;
+    background-color: var(--rose);
+}
+
+.company {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    font-size: 24px;
+    align-items: center;
+    justify-items: center;
+}
+
