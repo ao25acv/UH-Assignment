@@ -10,7 +10,7 @@ form.addEventListener("submit", function(event) {
     const subject = document.getElementById("subject").value;
     const message = document.getElementById("message").value;
 
-    const mailto = `mailto:yourname@email.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
+    const mailto = `mailto:alanogou@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(
         `Name: ${name}\nEmail: ${email}\n\n${message}`
     )}`;
 
